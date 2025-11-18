@@ -1,3 +1,5 @@
+datasets/lift/ph/image_v15.hdf5
+
 # pip distribution folder
 dist/
 
